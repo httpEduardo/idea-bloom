@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IdeaBloom</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Spline+Sans+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <p class="eyebrow">Markov idea generator</p>
+        <h1>IdeaBloom</h1>
+        <p>Grow a seed phrase into a stream of fresh directions.</p>
+      </header>
+      <section class="panel">
+        <label>Seed phrase
+          <input id="seedInput" placeholder="Start with a seed idea" />
+        </label>
+        <label>Length
+          <input id="lengthInput" type="number" value="30" />
+        </label>
+        <div class="actions">
+          <button id="generateButton">Generate</button>
+          <button id="seedButton" class="ghost">Load sample corpus</button>
+        </div>
+      </section>
+      <section class="panel">
+        <h2>Output</h2>
+        <p id="output" class="mono">Seed the model to begin.</p>
+      </section>
+    </main>
+    <div class="orb"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
